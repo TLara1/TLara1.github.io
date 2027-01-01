@@ -45,7 +45,7 @@ I have climbed for almost 13 years now, focusing mostly on bouldering. Some of m
   <li><em>Dugout Traverse V10</em>, Rocktown, GA</li>
   <li><em>The Ramp Sit V10</em>, Looking Glass Boulders, NC</li>
   <li><em>The Litz Problem V10</em>, Looking Glass Boulders, NC</li>
-  <li><em>Moulin Rouge</em>, Clear Creek, CO</li>
+  <li><em>Moulin Rouge V10</em>, Clear Creek, CO</li>
 </ul>
 
 <p>I also occasionally partake in local climbing competitions. Over the last few years, I have been a finalist in these competitions:</p>
