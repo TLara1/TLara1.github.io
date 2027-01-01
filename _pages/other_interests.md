@@ -30,17 +30,20 @@ toc:
     </div>
 </div>
 
-I have climbed for almost 12 years now, focusing mostly on bouldering. Some of my notable ascents include:
+I have climbed for almost 13 years now, focusing mostly on bouldering. Some of my notable ascents include:
 
 <ul>
   <li><em>God Module V11</em>, Horspens 40, AL</li>
   <li><em>Stasis V11</em>, Calico Basin, NV</li>
   <li><em>Mega Man V11</em>, Hospital Boulders, AL</li>
+  <li><em>Marietta Mangler (low line V10 and upper line V11)</em>, Palisades Boulders, GA</li>
   <li><em>Pocket Sands V10/11</em>, Hospital Boulders, AL</li>
-  <li><em>Marietta Mangler V10</em>, Palisades Boulders, GA</li>
   <li><em><a href="https://www.mountainproject.com/area/200694491/candy-with-a-k-boulder-area">3 Pads and a Toddler V10 FA</a></em>, Calico Basin, NV</li>
   <li><em>Hustle and Flow V10</em>, Hospital Boulders, AL</li>
   <li><em>Golden Harvest V10</em>, Rocktown, GA</li>
+  <li><em>Dugout Traverse V10</em>, Rocktown, GA</li>
+  <li><em>The Ramp Sit V10</em>, Looking Glass Boulders, NC</li>
+  <li><em>The Litz Problem V10</em>, Looking Glass Boulders, NC</li>
 </ul>
 
 <p>I also occasionally partake in local climbing competitions. Over the last few years, I have been a finalist in these competitions:</p>
