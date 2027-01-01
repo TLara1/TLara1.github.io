@@ -45,6 +45,7 @@ I have climbed for almost 13 years now, focusing mostly on bouldering. Some of m
   <li><em>Dugout Traverse V10</em>, Rocktown, GA</li>
   <li><em>The Ramp Sit V10</em>, Looking Glass Boulders, NC</li>
   <li><em>The Litz Problem V10</em>, Looking Glass Boulders, NC</li>
+  <li><em>Moulin Rouge</em>, Clear Creek, CO</li>
 </ul>
 
 <p>I also occasionally partake in local climbing competitions. Over the last few years, I have been a finalist in these competitions:</p>
@@ -59,7 +60,7 @@ I have climbed for almost 13 years now, focusing mostly on bouldering. Some of m
 </ul>
 
  <div style="margin-bottom: 20px;">
-   I also do a dangerously high amount of Moonboarding, having completed 502 benchmark problems. I am ranked 54th in the United States in the Moonboard rankings, a testament to my love of 40-degree crimp ladders. I also do a good amount of setting on CRG Cambridge's new spray wall, which is good fun! I've recently lacked a local moonboard, so I've begun tearing through climbs on the Tension Board 2.
+   I also do a dangerously high amount of Moonboarding, having completed 502 benchmark problems. I am ranked 54th in the United States in the Moonboard rankings, a testament to my love of 40-degree crimp ladders. I've recently lacked a local moonboard, so I've begun tearing through climbs on the Tension Board 2. I'm not the hugest fan of the Kilter Board since the climbs there tend to be a bit more morpho, but I do have over 300 climbs there as well.
  </div>
 
 ## Clarinet Playing
@@ -71,7 +72,7 @@ I have climbed for almost 13 years now, focusing mostly on bouldering. Some of m
 </div>
 
  <div style="margin-bottom: 20px;">
-I have played the clarinet for 13 years, first with the Decatur High School Wind Ensemble and then with the <a href="https://mta.mit.edu/music/performance/mit-wind-ensemble">MIT Wind Ensemble</a>. In high school, I played with the Georgia District Honour Band a few times, and more recently, I played for two years with the <a href="https://www.youtube.com/channel/UCVtU0-ALytaxlR68Tv8xZ2g">MIT Video Game Orchestra (VGO)</a>. I also occasionally play with chamber groups such as the <a href="https://ribotones.mit.edu">MIT Ribotones</a>, a group of MIT students who perform in retirement homes in the Boston and Cambridge area.
+I have played the clarinet for 13 years, first with the Decatur High School Wind Ensemble and then with the <a href="https://mta.mit.edu/music/performance/mit-wind-ensemble">MIT Wind Ensemble</a>. In high school, I played with the Georgia District Honour Band a few times, and more recently, I played for two years with the <a href="https://www.youtube.com/channel/UCVtU0-ALytaxlR68Tv8xZ2g">MIT Video Game Orchestra (VGO)</a>. I also occasionally play with chamber groups such as the <a href="https://ribotones.mit.edu">MIT Ribotones</a>, a group of MIT students who perform in retirement homes in the Boston and Cambridge area. Most recently, I have played with the Girton College music society.
 </div>
 
  <div style="margin-bottom: 20px;">
